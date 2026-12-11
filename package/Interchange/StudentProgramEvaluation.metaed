@@ -4,7 +4,7 @@ Interchange StudentProgramEvaluation
     2. Enables educators and administrators to pinpoint areas for improvement and implement changes to enhance student support.
     3. Enhances student engagement and satisfaction by providing valuable insights that enable educators to make targeted improvements, thereby enhancing the overall student experience and increasing engagement and satisfaction levels."
     domain entity StudentProgramEvaluation
-    domain entity EvaluationRubricDimension
+    domain entity EvaluationRubricDimensionRenamed
     domain entity ProgramEvaluation
     domain entity Program
     domain entity ProgramEvaluationObjective

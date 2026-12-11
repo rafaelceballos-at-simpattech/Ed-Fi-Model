@@ -48,7 +48,7 @@ The model is based upon multiple levels of definition, as follows:
     descriptor EnrollmentType
     descriptor EntryGradeLevelReason
     descriptor EntryType
-    domain entity EvaluationRubricDimension
+    domain entity EvaluationRubricDimensionRenamed
     descriptor ExitWithdrawType
     descriptor FederalLocaleCode
     descriptor GradeLevel

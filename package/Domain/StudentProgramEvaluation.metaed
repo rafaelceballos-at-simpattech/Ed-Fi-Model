@@ -1,6 +1,6 @@
 Subdomain StudentProgramEvaluation of TeachingAndLearning
     documentation "The Student Program Evaluation subdomain is aimed at capturing students' performance in programs."
-    domain entity EvaluationRubricDimension
+    domain entity EvaluationRubricDimensionRenamed
     domain entity Program
     descriptor ProgramCharacteristic
     domain entity ProgramEvaluation
